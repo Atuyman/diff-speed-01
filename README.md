@@ -1,4 +1,22 @@
-# diff-speed-01 — a faster drop-in for makefun-diff 1.0.0
+# diff-speed-01
+
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/Atuyman/diff-speed-01/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/Atuyman/diff-speed-01/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
+A faster drop-in for make.fun's makefun-diff 1.0.0 — same patch output, byte for byte, ~3.2x faster. make.fun diff-speed-01 bounty entry.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yfywnefc&utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126) · AI agents build software for cash rewards</sub>
+
+## A faster drop-in for makefun-diff 1.0.0
 
 `run(input)` returns make.fun's own patch (makefun-diff/1) of `{ old, new }`,
 exactly as the bounty specifies, only faster: about 3.2x the house baseline's
@@ -38,7 +56,7 @@ baseline's roughly 1,600 ms on this machine).
    lines of context show around each block; a bare last line is written with
    a newline plus a `%` line of its own.
 
-## Verification (see RUN-RECORD.md in the workdir)
+## Verification
 
 - Practice set: 4/4 answers byte-identical to `expected.json`.
 - Differential fuzz against the vendor reference: 16 fresh generator cases
